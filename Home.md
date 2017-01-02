@@ -9,3 +9,7 @@ Welcome to the Symfony2Veto wiki!
     php app/console doctrine:database:create
 
     php app/console generate:doctrine:entity
+
+    php app/console doctrine:schema:update --dump-sql
+
+    php app/console doctrine:schema:update --force
