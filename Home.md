@@ -13,3 +13,5 @@ Welcome to the Symfony2Veto wiki!
     php app/console doctrine:schema:update --dump-sql
 
     php app/console doctrine:schema:update --force
+
+    php app/console doctrine:fixtures:load
