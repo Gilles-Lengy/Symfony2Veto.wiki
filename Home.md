@@ -15,3 +15,5 @@ Welcome to the Symfony2Veto wiki!
     php app/console doctrine:schema:update --force
 
     php app/console doctrine:fixtures:load
+
+    php app/console doctrine:generate:form OCPlatformBundle:Advert
