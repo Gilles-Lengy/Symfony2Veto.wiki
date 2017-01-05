@@ -17,3 +17,7 @@ Welcome to the Symfony2Veto wiki!
     php app/console doctrine:fixtures:load
 
     php app/console doctrine:generate:form OCPlatformBundle:Advert
+
+    php app/console cache:clear --env=dev
+
+    php app/console cache:clear --env=prod
